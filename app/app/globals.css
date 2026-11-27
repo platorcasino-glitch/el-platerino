@@ -1,0 +1,274 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --bg: #090614;
+  --panel: #17112b;
+  --purple: #a45bff;
+  --pink: #ff4eb8;
+  --cyan: #4ce5ff;
+  --gold: #ffd36b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 10% 0%, #42135c 0%, transparent 40%),
+    radial-gradient(ellipse at 90% 30%, #102c50 0%, transparent 35%),
+    var(--bg);
+  color: white;
+  font-family: 'Outfit', sans-serif;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  border-bottom: 1px solid #48305f;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--pink);
+}
+
+.wallet {
+  padding: 12px 20px;
+  border: 1px solid var(--purple);
+  border-radius: 12px;
+  color: var(--gold);
+  background: #211633;
+  font-weight: 800;
+  box-shadow: 0 0 20px #a45bff30;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 0 70px;
+}
+
+.tag {
+  color: var(--cyan);
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 9vw, 100px);
+  font-weight: 900;
+  margin: 20px 0;
+  background: linear-gradient(
+    90deg,
+    #ff50bb,
+    #ad69ff,
+    #50e0ff,
+    #ffd36b
+  );
+  -webkit-background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 20px #a45bff50);
+}
+
+.hero p {
+  color: #aaa0c4;
+  letter-spacing: 4px;
+}
+
+.hero button,
+.play button {
+  border: none;
+  border-radius: 12px;
+  padding: 16px 28px;
+  margin-top: 25px;
+  color: white;
+  font-weight: 900;
+  background: linear-gradient(
+    100deg,
+    var(--pink),
+    var(--purple),
+    #397cff
+  );
+  box-shadow: 0 0 25px #a45bff50;
+  transition: .2s;
+}
+
+.hero button:hover,
+.play button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 35px #ff4eb880;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 75px;
+}
+
+.stats div {
+  padding: 25px;
+  border: 1px solid #493264;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #211638, #141020);
+}
+
+.stats small {
+  display: block;
+  color: #a99cbd;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.stats strong {
+  display: block;
+  margin-top: 12px;
+  color: var(--gold);
+  font-size: 24px;
+}
+
+.heading {
+  margin-bottom: 25px;
+}
+
+.heading h2 {
+  font-size: 32px;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 165px;
+  padding: 22px;
+  border: 1px solid #403052;
+  border-radius: 17px;
+  color: white;
+  background: linear-gradient(145deg, #211833, #151021);
+  transition: .25s;
+}
+
+.game:hover,
+.game.active {
+  border-color: var(--accent);
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.game span {
+  font-size: 38px;
+}
+
+.game strong {
+  font-size: 18px;
+}
+
+.game small {
+  color: #a99cbd;
+}
+
+.play {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+  margin: 70px 0;
+  padding: 40px;
+  border: 1px solid #68408c;
+  border-radius: 22px;
+  background: linear-gradient(145deg, #251638, #151021);
+}
+
+.play h2 {
+  font-size: 40px;
+}
+
+.play label {
+  display: block;
+  margin-top: 20px;
+  color: var(--cyan);
+  font-size: 12px;
+}
+
+.play input {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  border: 1px solid #69458a;
+  border-radius: 10px;
+  background: #0b0816;
+  color: white;
+}
+
+.big-icon {
+  display: grid;
+  place-items: center;
+  font-size: 140px;
+  min-height: 250px;
+  border-radius: 20px;
+  background: radial-gradient(circle, #57317b, #171027 70%);
+  text-shadow: 0 0 35px #d65dff;
+}
+
+footer {
+  padding: 50px 0;
+  text-align: center;
+  border-top: 1px solid #392849;
+  color: #887c9f;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+@media(max-width:800px) {
+  .games {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .play {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+
+  .hero {
+    padding: 60px 0;
+  }
+}
